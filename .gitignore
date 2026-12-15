@@ -1,0 +1,36 @@
+# Maven build output
+target/
+
+# Local databases
+*.db
+*.mv.db
+*.trace.db
+*.h2.db
+/data/
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+nbproject/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment / secrets
+.env
+.env.local
+application-local.properties
